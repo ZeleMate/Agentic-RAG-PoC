@@ -17,12 +17,12 @@ concurrency:
 
 jobs:
   repo-lint:
-    uses: ZeleMate/workflows/.github/workflows/repo-lint.yml@1908ed9c83fa76ed4361d2cccff80ae401503fc5  # v1.1.0
+    uses: ZeleMate/workflows/.github/workflows/repo-lint.yml@24d8065b830fa42bbef45b86cde5003abcf64df9  # v2.0.0
     permissions:
       contents: read
 
   security:
-    uses: ZeleMate/workflows/.github/workflows/security.yml@1908ed9c83fa76ed4361d2cccff80ae401503fc5  # v1.1.0
+    uses: ZeleMate/workflows/.github/workflows/security.yml@24d8065b830fa42bbef45b86cde5003abcf64df9  # v2.0.0
     permissions:
       contents: read
     with:
@@ -30,6 +30,7 @@ jobs:
       sast: false
 
   # This repo's own jobs. ci-local.yml is written once by the template and never updated.
+  # `$/` is GitHub's self-repository syntax, not a typo for `./` (zizmor's self-repository audit).
   local:
     uses: $/.github/workflows/ci-local.yml
     permissions:
