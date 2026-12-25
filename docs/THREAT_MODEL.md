@@ -1,4 +1,4 @@
-# Threat model — Agentic-RAG-PoC
+# Threat model for Agentic-RAG-PoC
 
 Living document. Update it when a new entry point, data store, external service is added. Last reviewed: _YYYY-MM-DD_.
 
